@@ -1,7 +1,5 @@
 Here you will find instructions on how to set up an archive for the first time.
 
-## First Time
-
 To start the program for the first time, run the `init` command in the folder you want your Fur Affinity archive to be
 located (you can use options or environment variables to operate on an archive in a different folder, see advanced usage
 for details).
@@ -19,7 +17,7 @@ Database initialised (version 5.0.10)
 
 The next step is to set up the files folder and the cookies.
 
-### Files Folder
+## Files Folder
 
 If you are okay with the database and files' folder being located in the same directory, skip to the next section.
 
@@ -41,7 +39,7 @@ falocalrepo config files-folder $NEW_PATH --absolute
 The program will confirm the new values, and copy any files present in an already existing folder to the new location.
 To avoid moving files, use the `--no-move` option.
 
-### Cookies
+## Cookies
 
 The cookies are used by the program together with the [FAAPI](https://github.com/FurryCoders/FAAPI) library to fetch
 information from the Fur Affinity website.
@@ -62,7 +60,7 @@ falocalrepo config cookies --cookie a '$COOKIE_A' --cookie b '$COOKIE_B'
 The program will confirm that the cookies have been saved and will prompt you to run the `download login` command to
 check their validity.
 
-### Check Cookies' Validity
+## Check Cookies' Validity
 
 To check if the cookies you have saved are valid, use the `download login` command.
 
