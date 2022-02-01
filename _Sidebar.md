@@ -3,3 +3,4 @@
 * [First Time Setup](First-Time-Setup)
 * [Downloading a User Folder](Downloading-a-User-Folder)
     * [Multiple Users/Folders](Downloading-a-User-Folder#downloading-multiple-users-andor-folders)
+* [Download Interface](Download-Interface)
