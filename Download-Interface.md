@@ -15,6 +15,7 @@ To the right is a dynamic sidebar that shows the current operation and, once it'
 | <pre>[&nbsp;DOWNLOAD&nbsp;]</pre>                     | Entry/page is being downloaded for parsing                                 |
 | <pre>[SEARCHING&nbsp;]</pre>                          | Entry is being searched in the database                                    |
 | <pre>[&nbsp;&nbsp;IN&nbsp;DB&nbsp;&nbsp;&nbsp;]</pre> | Entry is already in the archive and was not modified                       |
+| <pre>[NOT&nbsp;IN&nbsp;DB&nbsp;]</pre>                | Entry is not in the archive                                                |
 | <pre>[&nbsp;UPDATED&nbsp;&nbsp;]</pre>                | Entry is already in the archive and was updated                            |
 | <pre>[ADDED&nbsp;FAV&nbsp;]</pre>                     | Entry is already in the archive and a favorite was added                   |
 | <pre>[&nbsp;&nbsp;ADDED&nbsp;&nbsp;&nbsp;]</pre>      | Entry was not in the archive and has been added                            |
