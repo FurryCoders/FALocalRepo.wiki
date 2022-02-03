@@ -14,6 +14,7 @@ falocalrepo download users -u '$DL_USER' -f gallery
 ```
 
 ```
+$ falocalrepo download users -u rukis -f gallery
 Downloading: rukis/gallery
 1/01 0045117586 Himuro/Haida                                       [#######][#]
 1/02 0045060490 Young Grayson                                      [#######][#]
@@ -43,6 +44,7 @@ falocalrepo download users -u '$DL_USER' -f gallery -f scraps -f journals
 ```
 
 ```
+$ falocalrepo download users -u rukis -f gallery -f scraps -f journals
 Downloading: rukis/gallery
 1/01 0045117586 Himuro/Haida                                       [#######][#]
 1/02 0045060490 Young Grayson                                      [#######][#]
