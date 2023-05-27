@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Opening a Terminal](Opening-a-Terminal)
 * [Installation](Installation)
 * [First Time Setup](First-Time-Setup)
 * [Downloading a User Folder](Downloading-a-User-Folder)
